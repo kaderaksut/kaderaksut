@@ -38,9 +38,5 @@ Ankara Yıldırım Beyazıt Üniversitesi öğrencisiyim. Full-Stack Web Gelişt
 * **Odak Alanlarım:**  Veritabanı Yönetim Sistemleri ve Algoritma Geliştirme.
 ---
 
-## 📊 GitHub İstatistiklerim
 
-![Kader's GitHub Stats](https://github-readme-stats.vercel.app/api?username=kaderaksut&show_icons=true&theme=tokyonight)
-![En Çok Kullanılan Diller](https://github-readme-stats.vercel.app/api/top-langs/?username=kaderaksut&layout=compact&theme=tokyonight)
----
 
