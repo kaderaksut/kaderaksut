@@ -1,4 +1,4 @@
-# Merhaba, Ben Kader Aksüt 👋
+# Merhaba, Ben Kader 👋
 
 Ankara Yıldırım Beyazıt Üniversitesi'nde Bilgisayar Programcılığı öğrencisiyim. Full-Stack Web Geliştirme, Veritabanı Yönetim Sistemleri alanlarına ilgi duyuyor, kendimi bu teknolojilerde geliştiriyorum.
 
