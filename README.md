@@ -6,10 +6,10 @@ Ankara Yıldırım Beyazıt Üniversitesi'nde Bilgisayar Programcılığı öğr
 
 ## 🛠️ Yetkinlikler & Teknolojiler
 
-*   **Front-End:** HTML5, CSS3 (Glassmorphism UI), JavaScript
+*   **Front-End:** HTML5, CSS3, JavaScript
 *   **Back-End & CMS:** WordPress, Google Blogger
 *   **Veritabanı:** MS SQL Server, SQL İlişkisel Veritabanı Tasarımı
-*   **Donanım & Mantıksal Tasarım:** Dijital Elektronik, Mantık Devreleri (K-Maps, Adders)
+
 
 ---
 
