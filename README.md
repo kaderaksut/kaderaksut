@@ -1,6 +1,6 @@
 # Merhaba, Ben Kader 👋
 
-Ankara Yıldırım Beyazıt Üniversitesi'nde Bilgisayar Programcılığı öğrencisiyim. Full-Stack Web Geliştirme, Veritabanı Yönetim Sistemleri alanlarına ilgi duyuyor, kendimi bu teknolojilerde geliştiriyorum.
+Ankara Yıldırım Beyazıt Üniversitesi'nde Bilgisayar Programcılığı öğrencisiyim. Full-Stack Web Geliştirme, Veritabanı Yönetim Sistemleri, C# alanlarına ilgi duyuyor, kendimi bu teknolojilerde geliştiriyorum.
 
 ---
 
